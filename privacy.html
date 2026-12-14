@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>개인정보 처리방침 — 꾹꾹(KkukKkuk)</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background:#141214; color:#F6F0EC; max-width:720px; margin:0 auto; padding:36px 20px; line-height:1.75; }
+    h1, h2 { color:#E5B09B; }
+    h2 { font-size:17px; margin-top:24px; }
+    p, li { color:#DDD4CE; font-size:14px; }
+  </style>
+</head>
+<body>
+  <h1>꾹꾹(KkukKkuk) 개인정보 처리방침</h1>
+  <p>시행일: 2026-12-14 · 개인정보 보호책임자: 내쓸내만 (developer.nsnm@gmail.com)</p>
+  <h2>1. 수집하는 개인정보 항목</h2>
+  <ul>
+    <li>익명 계정 식별자(UUID) 및 선택적 Google 로그인 연동 시 이메일 주소</li>
+    <li>이용자가 직접 기록한 감정 회고 데이터(발생 시각, 상황 태그, 1차 감정, 에너지 레벨, 회복 여부, 선택적 자유 메모)</li>
+    <li>구독 결제 확인을 위한 비식별 구독 상태 정보 (결제 카드 정보는 Google Play가 처리하며 운영자는 보관하지 않습니다)</li>
+  </ul>
+  <h2>2. 개인정보의 보호 및 분리 저장</h2>
+  <p>모든 기록은 Supabase(PostgreSQL) 행 수준 보안(RLS)을 통해 본인 계정 외 접근이 철저히 차단되며, 자유 메모 및 이메일 등 민감 정보는 오류 분석·통계 로그에 절대 전송되지 않도록 자동 마스킹(PII Scrubbing) 처리됩니다.</p>
+  <h2>3. 보유 기간 및 즉시 파기</h2>
+  <p>이용자가 앱 내 [설정 > 모든 기록과 계정 삭제하기]를 실행하거나 developer.nsnm@gmail.com으로 삭제를 요청하면 모든 데이터는 지체 없이 영구 파기됩니다.</p>
+</body>
+</html>
